@@ -19,7 +19,7 @@ PWM | N | N | N
 SysCtrl | N | N | N
 DMA-MUX | N | N | N
 DMA | N | N | N
-USB | N | N | N
+USB | Troy | 2024/12/18 | ing
 SPI-Nor | N | N | N
 Thermal | N | N | N
 SARADC | N | N | N
