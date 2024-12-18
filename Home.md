@@ -10,8 +10,8 @@ GPIO | Troy | 2024/12/17 | ok
 Pinctrl | Troy | 2024/12/17 | ok
 EMMC | Troy | 2024/12/17 | ok
 Reset | Ze Huang | 2024/12/17 | ing
-SPI | Troy | 2024/12/17 | ing
-RTC | Troy | 2024/12/17 | ing
+SPI | Troy | 2024/12/17 | untest
+RTC | Troy | 2024/12/17 | ok
 eFuse | N | N | N
 Timer | N | N | N
 Watchdog | N | N | N
@@ -20,7 +20,7 @@ SysCtrl | N | N | N
 DMA-MUX | N | N | N
 DMA | N | N | N
 USB | N | N | N
-SPI Nor | N | N | N
+SPI-Nor | N | N | N
 Thermal | N | N | N
 SARADC | N | N | N
 
