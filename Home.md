@@ -20,8 +20,8 @@ SysCtrl | N | N | N | N | N | N
 DMA-MUX | N | N | N | N | N | N
 DMA | N | N | N | N | N | N
 USB | Troy & Ze Huang | 2024/12/18 | ing | mainline | None
-SPI-Nor | N | N | N | N | N | N
+SPI-Nor | Troy | 2024/12/19 | untest | mainline | N | N
 Thermal | N | N | N | N | N | N
-SARADC | N | N | N | N | N | N
+SARADC | Troy | 2024/12/19 | untest | mainline & since 6.12 | N | N
 
 </figure><br class="Apple-interchange-newline">
