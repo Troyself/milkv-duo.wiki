@@ -12,14 +12,14 @@ EMMC | Troy | 2024/12/17 | ok | since v6.10 | None
 Reset | Ze Huang | 2024/12/17 | ok | mainline | None 
 SPI | Troy | 2024/12/17 | untest | since v6.10 | None
 RTC | Troy | 2024/12/17 | ok | mainline | None
-eFuse | N | N | N | N | N | N
+eFuse | Ze Huang | 2024/12/19 | ing | mainline | N | N
 Timer | N | N | N | N | N | N
 Watchdog | N | N | N | N | N | N
 PWM | N | N | N | N | N | N
 SysCtrl | N | N | N | N | N | N
 DMA-MUX | N | N | N | N | N | N
 DMA | N | N | N | N | N | N
-USB | Troy | 2024/12/18 | ing | mainline | None
+USB | Troy & Ze Huang | 2024/12/18 | ing | mainline | None
 SPI-Nor | N | N | N | N | N | N
 Thermal | N | N | N | N | N | N
 SARADC | N | N | N | N | N | N
