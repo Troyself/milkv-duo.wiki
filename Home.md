@@ -23,5 +23,10 @@ USB | Troy & Ze Huang | 2024/12/18 | ing | mainline | None
 SPI-Nor | Troy | 2024/12/19 | untest | mainline | N | N
 Thermal | Troy | 2024/12/19 | ok | mainline & vendor | N | N
 SARADC | Troy | 2024/12/19 | untest | mainline & since 6.12 | N | N
-
+RCPU-Mailbox | N | N | N | N | N | N
+RCPU-smallcore | N | N | N | N | N | N
+RCPU-8051 | N | N | N | N | N | N
+DRM | N | N | N | N | N | N
+Media | N | N | N | N | N | N
+TPU | Troy | 2024/12/19 | ing | vendor | N
 </figure><br class="Apple-interchange-newline">
