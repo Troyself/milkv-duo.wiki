@@ -15,7 +15,7 @@ RTC | Troy | 2024/12/17 | ok | mainline | None
 eFuse | Ze Huang | 2024/12/19 | ing | mainline | N | N
 Timer | Troy | 2024/12/19 | ing | mainline | N | N
 Watchdog | Troy | 2024/12/19 | ok | mainline | N | N
-PWM | N | N | N | N | N | N
+PWM | Troy | 2024/12/19 | untest | mainline | N | N
 SysCtrl | Troy | 2024/12/19 | ok | mainline | N | N
 DMA-MUX | N | N | N | N | N | N
 DMA | N | N | N | N | N | N
