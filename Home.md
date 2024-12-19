@@ -14,14 +14,14 @@ SPI | Troy | 2024/12/17 | untest | since v6.10 | None
 RTC | Troy | 2024/12/17 | ok | mainline | None
 eFuse | Ze Huang | 2024/12/19 | ing | mainline | N | N
 Timer | N | N | N | N | N | N
-Watchdog | N | N | N | N | N | N
+Watchdog | Troy | 2024/12/19 | ing | N | N | N
 PWM | N | N | N | N | N | N
 SysCtrl | N | N | N | N | N | N
 DMA-MUX | N | N | N | N | N | N
 DMA | N | N | N | N | N | N
 USB | Troy & Ze Huang | 2024/12/18 | ing | mainline | None
 SPI-Nor | Troy | 2024/12/19 | untest | mainline | N | N
-Thermal | N | N | N | N | N | N
+Thermal | Troy | 2024/12/19 | ok | mainline & vendor | N | N
 SARADC | Troy | 2024/12/19 | untest | mainline & since 6.12 | N | N
 
 </figure><br class="Apple-interchange-newline">
