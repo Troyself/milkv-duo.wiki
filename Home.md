@@ -13,10 +13,10 @@ Reset | Ze Huang | 2024/12/17 | ok | mainline | None
 SPI | Troy | 2024/12/17 | untest | since v6.10 | None
 RTC | Troy | 2024/12/17 | ok | mainline | None
 eFuse | Ze Huang | 2024/12/19 | ing | mainline | N | N
-Timer | N | N | N | N | N | N
+Timer | Troy | 2024/12/19 | ing | mainline | N | N
 Watchdog | Troy | 2024/12/19 | ok | mainline | N | N
 PWM | N | N | N | N | N | N
-SysCtrl | N | N | N | N | N | N
+SysCtrl | Troy | 2024/12/19 | ok | mainline | N | N
 DMA-MUX | N | N | N | N | N | N
 DMA | N | N | N | N | N | N
 USB | Troy & Ze Huang | 2024/12/18 | ing | mainline | None
