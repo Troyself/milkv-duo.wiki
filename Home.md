@@ -10,8 +10,8 @@ GPIO | Troy | 2024/12/17 | ok | since v6.8 | None
 Pinctrl | Troy | 2024/12/17 | ok | since v6.12 | None
 EMMC | Troy | 2024/12/17 | ok | since v6.10 | None
 Reset | Ze Huang | 2024/12/17 | ok | mainline | None 
-SPI | Troy | 2024/12/17 | untest | since v6.10 | None
-RTC | Troy | 2024/12/17 | ok | mainline | None
+SPI | Troy | 2024/12/18 | untest | since v6.10 | None
+RTC | Troy | 2024/12/18 | ok | mainline | None
 eFuse | Ze Huang | 2024/12/19 | ing | mainline | N | N
 Timer | Troy | 2024/12/19 | ing | mainline | N | N
 Watchdog | Troy | 2024/12/19 | ok | mainline | N | N
