@@ -13,7 +13,7 @@ Reset | Ze Huang | 2024/12/17 | ok | mainline | None
 SPI | Troy | 2024/12/18 | untest | since v6.10 | None
 RTC | Troy | 2024/12/18 | ok | mainline | None
 eFuse | Ze Huang | 2024/12/19 | ing | mainline | N | N
-Timer | Troy & Ze Huang | 2024/12/23 | untest | mainline | N | N
+Timer | Troy & Ze Huang | 2024/12/23 | ok | mainline | N | N
 Watchdog | Troy | 2024/12/19 | ok | mainline | N | N
 PWM | Troy | 2024/12/19 | untest | mainline | N | N
 SysCtrl | Troy | 2024/12/19 | ok | mainline | N | N
