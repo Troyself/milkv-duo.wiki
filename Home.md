@@ -28,5 +28,5 @@ RCPU-smallcore | N | N | N | N | N | N
 RCPU-8051 | N | N | N | N | N | N
 DRM | N | N | N | N | N | N
 Media | N | N | N | N | N | N
-TPU | Troy | 2024/1/13 | ok | vendor | N
+TPU | Troy | 2025/1/13 | ok | vendor | N
 </figure><br class="Apple-interchange-newline">
