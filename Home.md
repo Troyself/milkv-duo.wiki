@@ -5,7 +5,7 @@ Welcome to the milkv-duo wiki!
 Component | Owner | Date | Status | Sources | Comment
 -- | -- | -- | -- | -- | -- |
 ETH | Troy | 2024/12/17 | ok | mainline | None
-I2C | Troy | 2024/12/17 | untest | since v6.10 | None
+I2C | Troy | 2024/12/17 | ok | since v6.10 | None
 GPIO | Troy | 2024/12/17 | ok | since v6.8 | None
 Pinctrl | Troy | 2024/12/17 | ok | since v6.12 | None
 EMMC | Troy | 2024/12/17 | ok | since v6.10 | None
